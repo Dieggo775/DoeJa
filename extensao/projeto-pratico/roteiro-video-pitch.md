@@ -31,6 +31,6 @@ Números da validação lado a lado (antes x depois) e o depoimento da institui�
 
 ## 5. Fechamento (3:40 a 4:00)
 
-> O DoeJá usa tecnologia simples a favor do ODS 1, Erradicação da Pobreza. Eu sou Diego Araujo, de Análise e Desenvolvimento de Sistemas da UniFECAF. Obrigado!
+> O DoeJá usa tecnologia simples a favor do ODS 1, Erradicação da Pobreza. Eu sou Diego do Monte Araujo, de Análise e Desenvolvimento de Sistemas da UniFECAF. Obrigado!
 
 Antes de gravar: abrir o site uns minutos antes (o servidor gratuito "dorme"), navegador em tela cheia e nenhuma senha aparecendo.

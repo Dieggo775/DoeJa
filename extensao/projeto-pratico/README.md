@@ -1,6 +1,6 @@
 # Projeto Prático – Extensão Curricularizada Tech
 
-**Aluno:** Diego Araujo · **Curso:** Análise e Desenvolvimento de Sistemas · **UniFECAF** · 2026
+**Aluno:** Diego do Monte Araujo · **Curso:** Análise e Desenvolvimento de Sistemas · **UniFECAF** · 2026
 
 **Temática 1:** Digitalização e Automação de Processos Sociais · **ODS 1:** Erradicação da Pobreza
 

@@ -4,7 +4,7 @@ Sistema web que conecta **doadores** a **centros de doação** (ONGs, igrejas, c
 pontos de arrecadação) de Taboão da Serra/SP. O doador vê no mapa **quem está precisando de quê agora**,
 registra a doação e o centro confirma o recebimento. Os números de uso viram indicadores de impacto.
 
-- **Autor:** Diego Araujo ([@Dieggo775](https://github.com/Dieggo775)), Análise e Desenvolvimento de Sistemas, UniFECAF
+- **Autor:** Diego do Monte Araujo ([@Dieggo775](https://github.com/Dieggo775)), Análise e Desenvolvimento de Sistemas, UniFECAF
 - **Projeto de Extensão Curricularizada 2026**, Taboão da Serra/SP
 - **Temática 1:** Digitalização e Automação de Processos Sociais (gestão de doações)
 - **ODS 1:** Erradicação da Pobreza
@@ -140,5 +140,5 @@ O DoeJá foi usado em dois trabalhos da UniFECAF, cada um na sua pasta:
 
 ## Autor
 
-Desenvolvido por **Diego Araujo**, aluno de Análise e Desenvolvimento de Sistemas na UniFECAF, como projeto de
+Desenvolvido por **Diego do Monte Araujo**, aluno de Análise e Desenvolvimento de Sistemas na UniFECAF, como projeto de
 extensão em 2026. Código: https://github.com/Dieggo775/doeja
