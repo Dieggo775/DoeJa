@@ -76,3 +76,6 @@ logs/
 .env
 .env.*
 !.env.example
+
+# Pasta local antiga de rascunhos (substituida por extensao/)
+entrega/

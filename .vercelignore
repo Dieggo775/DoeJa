@@ -11,3 +11,4 @@ frontend/Dockerfile
 frontend/nginx.conf
 frontend/vercel.json
 frontend/.vercelignore
+extensao

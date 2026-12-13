@@ -4,9 +4,11 @@ Sistema web que conecta **doadores** a **centros de doação** (ONGs, igrejas, c
 pontos de arrecadação) de Taboão da Serra/SP. O doador vê no mapa **quem está precisando de quê agora**,
 registra a doação e o centro confirma o recebimento. Os números de uso viram indicadores de impacto.
 
-- **Projeto de Extensão Curricularizada – UniFECAF (ADS)**
+- **Autor:** Diego Araujo ([@Dieggo775](https://github.com/Dieggo775)), Análise e Desenvolvimento de Sistemas, UniFECAF
+- **Projeto de Extensão Curricularizada 2026**, Taboão da Serra/SP
 - **Temática 1:** Digitalização e Automação de Processos Sociais (gestão de doações)
 - **ODS 1:** Erradicação da Pobreza
+- **No ar:** https://doeja.vercel.app
 
 ## O problema
 
@@ -69,7 +71,7 @@ Variáveis do `.env`:
 ### Publicar na internet
 
 No ar em **https://doeja.vercel.app**. Site na **Vercel**, API no **Render** e banco no **Neon**, todos gratuitos. Passo a passo em
-[`docs/05-DEPLOY.md`](docs/05-DEPLOY.md) (arquivos `frontend/vercel.json` e `render.yaml`).
+[`docs/DEPLOY.md`](docs/DEPLOY.md) (arquivos `frontend/vercel.json` e `render.yaml`).
 
 ### Dados de demonstração
 
@@ -127,7 +129,16 @@ Sobe um PostgreSQL descartável e roda **34 testes**:
 | `PATCH /api/doacoes/{id}/status` | doador ou centro | Entregue, confirmada ou cancelada |
 | `GET /api/admin/centros?status=` · `PATCH /api/admin/centros/{id}/status` | ADMIN | Moderação de cadastros |
 
-## Documentação do projeto de extensão
+## Trabalhos de extensão
 
-A pasta [`docs/`](docs/) tem o material de apoio para a entrega: conteúdo do relatório, roteiro de validação
-com a instituição, protocolo de métricas antes/depois, roteiro do vídeo pitch e a tabela de planejamento.
+O DoeJá foi usado em dois trabalhos da UniFECAF, cada um na sua pasta:
+
+| Pasta | Trabalho |
+|---|---|
+| [`extensao/projeto-pratico/`](extensao/projeto-pratico/) | Projeto Prático (Extensão Curricularizada Tech): relatório final, tabela de planejamento, roteiros de validação e do vídeo pitch |
+| [`extensao/agente-sustentabilidade/`](extensao/agente-sustentabilidade/) | A Extensão Curricularizada e os ODS (Agente da Sustentabilidade): campanha de arrecadação organizada com o DoeJá, com cartaz e mensagens de divulgação |
+
+## Autor
+
+Desenvolvido por **Diego Araujo**, aluno de Análise e Desenvolvimento de Sistemas na UniFECAF, como projeto de
+extensão em 2026. Código: https://github.com/Dieggo775/doeja
