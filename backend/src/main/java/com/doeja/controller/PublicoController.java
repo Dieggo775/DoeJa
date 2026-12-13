@@ -21,12 +21,15 @@ public class PublicoController {
     private final CentroDoacaoService centros;
     private final EstatisticasService estatisticas;
     private final boolean demonstracao;
+    private final String versao;
 
     public PublicoController(CentroDoacaoService centros, EstatisticasService estatisticas,
-                             @Value("${doeja.demo.enabled:false}") boolean demonstracao) {
+                             @Value("${doeja.demo.enabled:false}") boolean demonstracao,
+                             @Value("${RENDER_GIT_COMMIT:local}") String versao) {
         this.centros = centros;
         this.estatisticas = estatisticas;
         this.demonstracao = demonstracao;
+        this.versao = versao.length() > 7 ? versao.substring(0, 7) : versao;
     }
 
     @GetMapping("/categorias")
@@ -39,9 +42,12 @@ public class PublicoController {
         return estatisticas.calcular();
     }
 
-    /** O front usa "demonstracao" para avisar que as instituições exibidas são fictícias. */
+    /**
+     * O front usa "demonstracao" para avisar que as instituições exibidas são fictícias.
+     * "versao" é o commit publicado (o Render informa em RENDER_GIT_COMMIT).
+     */
     @GetMapping("/info")
     public Map<String, Object> info() {
-        return Map.of("demonstracao", demonstracao);
+        return Map.of("demonstracao", demonstracao, "versao", versao);
     }
 }
