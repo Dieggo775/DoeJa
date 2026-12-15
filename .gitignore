@@ -79,3 +79,6 @@ logs/
 
 # Pasta local antiga de rascunhos (substituida por extensao/)
 entrega/
+
+# prints com dados pessoais sem tarja (ficam só no computador)
+*-ORIGINAL.png

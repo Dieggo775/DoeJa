@@ -9,9 +9,10 @@ Entregáveis pedidos no roteiro da disciplina (Unidade 4): solução funcional, 
 | Arquivo | O que é |
 |---|---|
 | `Relatorio_DoeJa.pptx` | Relatório final no modelo da UniFECAF (versão editável) |
-| `Relatorio_DoeJa_RASCUNHO.pdf` | Prévia do relatório em PDF (ainda com os campos da validação a completar) |
+| `Relatorio_DoeJa.pdf` | Relatório final em PDF, para entrega |
 | `Tabela_de_Planejamento_DoeJa.xlsx` | Tabela de planejamento (modelo UniFECAF) |
 | `prints/` | Telas do DoeJá usadas no relatório |
+| `prints/uso-real/` | Validação com usuários reais: PAC Dom Bosco (centro) e uma doadora (dados pessoais ocultados) |
 | `roteiro-validacao.md` | Roteiro da visita e do teste com a instituição |
 | `metricas-antes-depois.md` | Como medir os resultados antes e depois |
 | `roteiro-video-pitch.md` | Roteiro do vídeo de até 4 minutos |
