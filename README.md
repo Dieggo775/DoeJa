@@ -135,7 +135,7 @@ O DoeJá foi usado em dois trabalhos da UniFECAF, cada um na sua pasta:
 
 | Pasta | Trabalho |
 |---|---|
-| [`extensao/projeto-pratico/`](extensao/projeto-pratico/) | Projeto Prático (Extensão Curricularizada Tech): relatório final, tabela de planejamento, roteiros de validação e do vídeo pitch |
+| [`extensao/projeto-pratico/`](extensao/projeto-pratico/) | Projeto Prático (Extensão Curricularizada Tech): relatório final, tabela de planejamento, roteiro de validação e evidências de uso real |
 | [`extensao/agente-sustentabilidade/`](extensao/agente-sustentabilidade/) | A Extensão Curricularizada e os ODS (Agente da Sustentabilidade): campanha de arrecadação organizada com o DoeJá, com cartaz e mensagens de divulgação |
 
 ## Autor
